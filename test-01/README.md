@@ -24,3 +24,18 @@ apt-get update && apt-get install -y \
 ```
 
 
+
+## docker hub
+---
+
+
+```sh
+docker build -t handsondocker:latest .
+```
+
+* pode publicar no registry
+```sh
+docker push ovvesley/handsondocker:latest
+````
+
+

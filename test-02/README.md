@@ -20,7 +20,7 @@ docker build -t handsondocker:latest .
 
 * pode publicar no registry
 ```sh
-docker push ovvesley/handsondocker:latets
+docker push ovvesley/handsondocker:latest
 ````
 
 
